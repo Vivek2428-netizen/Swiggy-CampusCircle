@@ -1,0 +1,60 @@
+# ─── dependencies ──────────────────────────────────────────────────────────
+node_modules/
+.pnp
+.pnp.js
+.pnp.cjs
+.yarn/cache
+.yarn/unplugged
+.yarn/install-state.gz
+
+# ─── build output ──────────────────────────────────────────────────────────
+.next/
+out/
+build/
+dist/
+.turbo/
+*.tsbuildinfo
+next-env.d.ts
+.swc/
+
+# ─── env & secrets (keep the template) ────────────────────────────────────
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+!public/**/*.key
+.secrets/
+.vercel/
+
+# ─── local database & logs ────────────────────────────────────────────────
+data/
+/tmp/
+logs/
+*.log
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ─── delivery archives (regenerate with tools/) ───────────────────────────
+deliverables/*.zip
+deliverables/*.tar.gz
+
+# ─── test / coverage ──────────────────────────────────────────────────────
+coverage/
+.nyc_output/
+playwright-report/
+test-results/
+
+# ─── os / editor ──────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# ─── misc ─────────────────────────────────────────────────────────────────
+.cache/
+.eslintcache
+*.orig
+*.rej
